@@ -185,4 +185,18 @@ window.I18N.en = {
   "tracker.omc.b": "About this tracker",
   "tracker.omc.p": "DCF is written and operated by the Omniverse Compute (OMC) team — a decentralized GPU network project on BNB Chain, currently in public testnet. That is a conflict of interest for a page like this one, so we handle it the blunt way: no OMC row, no OMC price, and every competitor figure sourced to its own page. Judge the table on whether it is checkable, not on who runs the site.",
   "tracker.omc.a": "About OMC →",
+  "dc.notice": "DCF briefing"
+  ,"dc.t1": "Honest numbers, strong opinions, no paywall"
+  ,"dc.t2": "GPU markets and DePIN economics, dissected weekly"
+  ,"dc.t3": "Follow the purchase orders, not the press releases"
+  ,"dc.t4": "From FLOPs to the final invoice"
+  ,"dc.t5": "Independent analysis from the OMC team"
+  ,"dc.t6": "Every competitor figure sourced to its own page"
+  ,"dc.heat": "This week's reading"
+  ,"dc.r1": "GPU markets · weekly dissection"
+  ,"dc.r2": "DePIN economics · honest numbers"
+  ,"dc.r3": "The price of AI · from FLOPs to invoice"
+  ,"dc.r4": "Agent economy · continuous inference load"
+  ,"dc.r5": "Data centers · power and cooling reality"
+  ,"dc.r6": "No paywall · strong opinions"
 };
